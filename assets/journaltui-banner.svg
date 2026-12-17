@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="1200" height="520" role="img" aria-label="JOURNALTUI banner">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1020"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#0a1222"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#67e8f9"/>
+      <stop offset="50%" stop-color="#86efac"/>
+      <stop offset="100%" stop-color="#fde68a"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#4ade80" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="glow1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#000000" flood-opacity="0.45"/>
+    </filter>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#94a3b8" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <clipPath id="winclip">
+      <rect x="86" y="212" width="1028" height="280" rx="16"/>
+    </clipPath>
+  </defs>
+
+  <rect width="1200" height="520" rx="24" fill="url(#bg)"/>
+  <rect width="1200" height="520" rx="24" fill="url(#grid)"/>
+  <ellipse cx="210" cy="120" rx="280" ry="160" fill="url(#glow1)"/>
+  <ellipse cx="1020" cy="410" rx="300" ry="170" fill="url(#glow2)"/>
+
+  <g font-family="JetBrains Mono, Fira Code, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+    <rect x="448" y="26" width="304" height="30" rx="15" fill="#22d3ee" fill-opacity="0.10" stroke="#22d3ee" stroke-opacity="0.35"/>
+    <circle cx="468" cy="41" r="4" fill="#4ade80"/>
+    <text x="482" y="46" fill="#a5f3fc" font-size="13" letter-spacing="1.2">SYSTEMD JOURNAL · TUI</text>
+
+    <text x="600" y="132" text-anchor="middle" font-size="88" font-weight="800" letter-spacing="7" fill="url(#title)">JOURNALTUI</text>
+    <rect x="318" y="152" width="564" height="4" rx="2" fill="url(#accent)"/>
+
+    <text x="600" y="187" text-anchor="middle" font-family="Inter, Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#cbd5e1">Read systemd logs without memorizing journalctl flags.</text>
+
+    <g filter="url(#shadow)">
+      <rect x="86" y="212" width="1028" height="280" rx="16" fill="#0a0f1c" stroke="#334155" stroke-width="1.5"/>
+    </g>
+
+    <g clip-path="url(#winclip)">
+      <rect x="86" y="212" width="1028" height="34" fill="#111827"/>
+      <circle cx="112" cy="229" r="6" fill="#f87171"/>
+      <circle cx="134" cy="229" r="6" fill="#fbbf24"/>
+      <circle cx="156" cy="229" r="6" fill="#4ade80"/>
+      <text x="180" y="234" fill="#94a3b8" font-size="12">journaltui — Logs — 500 entries</text>
+      <rect x="986" y="221" width="104" height="18" rx="9" fill="#22c55e" fill-opacity="0.14" stroke="#22c55e" stroke-opacity="0.4"/>
+      <text x="1014" y="234" fill="#86efac" font-size="11">● LIVE</text>
+
+      <line x1="86" y1="246" x2="1114" y2="246" stroke="#1e293b"/>
+
+      <rect x="86" y="246" width="286" height="246" fill="#0d1424"/>
+      <line x1="372" y1="246" x2="372" y2="492" stroke="#1e293b"/>
+      <text x="108" y="276" fill="#67e8f9" font-size="13" font-weight="700" letter-spacing="1">OPTIONS</text>
+
+      <g font-size="13">
+        <text x="108" y="306" fill="#fbbf24">▸</text>
+        <text x="128" y="306" fill="#94a3b8">Time</text>
+        <text x="208" y="306" fill="#e2e8f0">Last 1h</text>
+
+        <text x="128" y="332" fill="#94a3b8">Priority</text>
+        <text x="208" y="332" fill="#fca5a5">err</text>
+
+        <text x="128" y="358" fill="#94a3b8">Source</text>
+        <text x="208" y="358" fill="#e2e8f0">All</text>
+
+        <text x="128" y="384" fill="#94a3b8">Unit</text>
+        <text x="208" y="384" fill="#e2e8f0">sshd.service</text>
+
+        <text x="128" y="410" fill="#94a3b8">Boot</text>
+        <text x="208" y="410" fill="#e2e8f0">Current boot</text>
+
+        <text x="128" y="436" fill="#94a3b8">Lines</text>
+        <text x="208" y="436" fill="#e2e8f0">500</text>
+
+        <text x="128" y="462" fill="#94a3b8">Follow</text>
+        <text x="208" y="462" fill="#86efac">On (2s)</text>
+      </g>
+
+      <g font-size="13">
+        <rect x="388" y="262" width="696" height="58" rx="8" fill="#1e293b" fill-opacity="0.55"/>
+
+        <text x="404" y="282" fill="#64748b">10:20:05</text>
+        <rect x="480" y="269" width="44" height="18" rx="4" fill="#ef4444"/>
+        <text x="491" y="282" fill="#0b1020" font-size="11" font-weight="700">ERR</text>
+        <text x="538" y="282" fill="#67e8f9">sshd.service</text>
+        <text x="404" y="306" fill="#e2e8f0">Failed password for invalid user admin from 10.0.0.5 port 52314 ssh2</text>
+
+        <text x="404" y="342" fill="#64748b">10:19:48</text>
+        <rect x="480" y="329" width="44" height="18" rx="4" fill="#facc15"/>
+        <text x="487" y="342" fill="#0b1020" font-size="11" font-weight="700">WARN</text>
+        <text x="538" y="342" fill="#67e8f9">NetworkManager.service</text>
+        <text x="404" y="366" fill="#e2e8f0">device (wlp2s0): state change: disconnected -&gt; unavailable</text>
+
+        <text x="404" y="402" fill="#64748b">10:19:12</text>
+        <rect x="480" y="389" width="44" height="18" rx="4" fill="#22c55e"/>
+        <text x="492" y="402" fill="#0b1020" font-size="11" font-weight="700">INFO</text>
+        <text x="538" y="402" fill="#67e8f9">systemd</text>
+        <text x="404" y="426" fill="#e2e8f0">Started OpenSSH server daemon.</text>
+
+        <text x="404" y="462" fill="#64748b">10:18:55</text>
+        <rect x="480" y="449" width="44" height="18" rx="4" fill="#22c55e"/>
+        <text x="492" y="462" fill="#0b1020" font-size="11" font-weight="700">INFO</text>
+        <text x="538" y="462" fill="#67e8f9">kernel</text>
+        <text x="404" y="486" fill="#e2e8f0">TCP: request_sock_TCP: Possible SYN flooding on port 443.</text>
+      </g>
+    </g>
+  </g>
+</svg>
